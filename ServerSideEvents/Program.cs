@@ -39,8 +39,7 @@ app.MapGet("/SSE", async (CancellationToken ct, MoqDataRetrieverService service,
     }
 
 })
-.WithName("ServerSideEvents")
-.WithOpenApi();
+.WithName("ServerSideEvents");
 
 app.Run();
 
